@@ -1,0 +1,11 @@
+FICHA DE VIDEOJUEGO
+=========
+Estudiante: Renato G. Trentini
+Node.js: v22.13.1
+Plataforma del Sistema: win32
+
+Titulo: Batman Arkham City
+Desarrollador: Estudios Rocksteady
+Año: 2011
+Plataformas: PC, Playstation 3, Nintendo Wii - U, Xbox One, Playstation 4, Nintendo Switch
+¿Es Multijugador?: No
